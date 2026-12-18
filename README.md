@@ -104,9 +104,6 @@ The project built upon the existing DPGUard research prototype and focused on au
 
 Contributed to the development of a campus application for HOGENT as part of a team project.
 
-**Technologies:** Blazor, C#, ASP.NET 9, Entity Framework Core 9, SQL.
-
----
 
 ## 🛠️ Tech Stack & Technologies
 
@@ -114,67 +111,68 @@ Here are the technologies and tools I've worked with throughout my education, pr
 
 ### Frontend Development
 
-- JavaScript
-- TypeScript
-- HTML5
-- CSS3
-- React.js
-- Vue.js / Vue 3
-- PrimeVue
-- Vue Router
-- Vue i18n
-- Vite
-- TinyMCE
-- Blazor
-- Jetpack Compose
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![PrimeVue](https://img.shields.io/badge/PrimeVue-41B883?style=for-the-badge&logo=primevue&logoColor=white)
+![Vue Router](https://img.shields.io/badge/Vue_Router-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Vue i18n](https://img.shields.io/badge/Vue_I18n-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TinyMCE](https://img.shields.io/badge/TinyMCE-2F2E8B?style=for-the-badge&logo=tinymce&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
 ### Backend Development
 
-- C#
-- Java
-- Python
-- PHP
-- Node.js
-- ASP.NET Core
-- Symfony
-- Doctrine ORM
-- REST APIs
-- FastEndpoints
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
+![Doctrine](https://img.shields.io/badge/Doctrine-000000?style=for-the-badge&logo=doctrine&logoColor=white)
+![FastEndpoints](https://img.shields.io/badge/FastEndpoints-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 ### Databases & Data
 
-- SQL
-- PostgreSQL
-- Redis
-- GraphQL
-- Entity Framework Core
-- JSON & XML
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![XML](https://img.shields.io/badge/XML-005A9C?style=for-the-badge&logo=xml&logoColor=white)
 
 ### AI & Emerging Technologies – Exploring
 
-- Retrieval-Augmented Generation (RAG)
-- Large Language Models (LLMs)
-- Model Context Protocol (MCP)
-- AI Agents
-- AI-powered integrations
+![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge)
+![AI Integration](https://img.shields.io/badge/AI_Integration-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 ### Testing & Quality
 
-- JUnit
-- xUnit
-- bUnit
-- NSubstitute
-- Shouldly
-- FluentValidation
-- Playwright
-- Cypress
-- Lighthouse
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![bUnit](https://img.shields.io/badge/bUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![NSubstitute](https://img.shields.io/badge/NSubstitute-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Shouldly](https://img.shields.io/badge/Shouldly-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![FluentValidation](https://img.shields.io/badge/FluentValidation-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white)
 
 ### Tools & Development Environment
 
-- Docker
-- Eclipse
-- Visual Studio
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
 ---
 
