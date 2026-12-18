@@ -88,16 +88,6 @@ Explored Retrieval-Augmented Generation by building an application that combines
 
 **Focus:** Artificial Intelligence, LLMs, RAG.
 
-### 🛡️ Dark Pattern Detection – Android Proof of Concept
-
-**HOGENT | Bachelor's Thesis**
-
-Developed an Android proof of concept for automatically detecting dark patterns in streaming service interfaces.
-
-The project built upon the existing DPGUard research prototype and focused on automatically initiating screenshot analysis during the use of streaming applications.
-
-**Technologies:** Kotlin, Android, Jetpack Compose, DPGUard.
-
 ### 🎓 HOGENT Campus Application
 
 **Academic Group Project**
